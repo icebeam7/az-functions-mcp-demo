@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "live_mcp_cf": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7019",
+      "launchBrowser": false
+    }
+  }
+}
